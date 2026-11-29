@@ -1,5 +1,12 @@
 # Laravel MediaLibrary AudioWaveform Changelog
 
+## 4.0.0 – 2026-11-29
+* Add support for Laravel 13
+* Drop support for Laravel 10
+* Add support for PHP 8.6
+* Update actions and dev dependencies
+* Minimum PHP version is now PHP 8.2, as required by Laravel 11
+
 ## 3.1.0 – 2025-08-12
 * Add support for transparent backgrounds, thanks to @normanyung
 * Restore missing image referenced in readme
