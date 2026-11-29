@@ -30,8 +30,7 @@
     "phpcompatibility/php-compatibility": "^10.0.0@dev",
     "phpstan/phpstan": "^1.12.0",
     "squizlabs/php_codesniffer": "^4.0.1",
-    "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
-    "roave/security-advisories": "dev-latest"
+    "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0"
   },
   "autoload": {
     "psr-4": {
